@@ -1,0 +1,10 @@
+name: ara4667
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bench Tools Chronicler — bench tools chronicler with timeline, milestones, notes and retrospective (ARA 4667, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4667:
+    main: src/main.cr
